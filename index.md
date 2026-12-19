@@ -34,6 +34,6 @@ HueDrop is suitable for all ages and collects no information from anyone, includ
 
 If this policy ever changes, the updated version will be published at this same address with a new effective date.
 
-## Contact
+## Support & Contact
 
-Questions about this policy can be sent to the developer through the support link on HueDrop's App Store page.
+Have a question, bug report, or feedback about HueDrop? Reach out anytime at **aa.aliakkaya@icloud.com** and I'll get back to you as soon as possible.
